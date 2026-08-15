@@ -8,6 +8,12 @@
       "port": 8100
     },
     {
+      "name": "headshot-lander",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "/Users/ruzbeh.i/IdeaProjects/SIdeProjects/headshot-studio/.worktrees/lander-reel", "--", "-p", "3111"],
+      "port": 3111
+    },
+    {
       "name": "dashboard",
       "runtimeExecutable": "bash",
       "runtimeArgs": ["dashboard/start-dev.sh"],
