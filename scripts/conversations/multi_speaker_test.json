@@ -1,0 +1,381 @@
+{
+  "title": "Two-person conversation, long pause, then a four-person meeting",
+  "description": "Synthetic multi-speaker test asset for ASR / diarization / speaker-counting pipelines.",
+  "speakers": {
+    "Alex": {
+      "gender": "male",
+      "accent": "en_GB",
+      "say_voice": "Daniel",
+      "elevenlabs_voice": "male_pro"
+    },
+    "Priya": {
+      "gender": "female",
+      "accent": "en_US",
+      "say_voice": "Samantha",
+      "elevenlabs_voice": "female_clear"
+    },
+    "Rohan": {
+      "gender": "male",
+      "accent": "en_IN",
+      "say_voice": "Rishi",
+      "elevenlabs_voice": "male_deep"
+    },
+    "Chloe": {
+      "gender": "female",
+      "accent": "en_AU",
+      "say_voice": "Karen",
+      "elevenlabs_voice": "narrator"
+    }
+  },
+  "sections": [
+    {
+      "id": "part-1-dialogue",
+      "label": "Part 1 - two-person conversation",
+      "speakers": [
+        "Alex",
+        "Priya"
+      ],
+      "segments": [
+        {
+          "speaker": "Alex",
+          "text": "Morning Priya. Did you get a chance to look at the numbers I sent over last night?",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Priya",
+          "text": "I did, yeah. I read them twice actually, because the first time I thought I'd misread the conversion column.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Alex",
+          "text": "You didn't misread it. Six point five percent. That's from completed signup to a paid order.",
+          "pause_after": 0.8
+        },
+        {
+          "speaker": "Priya",
+          "text": "That's brutal. What was it three months ago?",
+          "pause_after": 0.4
+        },
+        {
+          "speaker": "Alex",
+          "text": "Just over eleven. So we've nearly halved, and nothing on the checkout side changed in that window.",
+          "pause_after": 0.7
+        },
+        {
+          "speaker": "Priya",
+          "text": "Nothing at all? No pricing change, no new gate?",
+          "pause_after": 0.4
+        },
+        {
+          "speaker": "Alex",
+          "text": "One thing changed. We added the quality threshold on generated results. If a result scores below the bar we regenerate it silently.",
+          "pause_after": 0.9
+        },
+        {
+          "speaker": "Priya",
+          "text": "Ah. So people are waiting longer without being told why.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Alex",
+          "text": "Exactly. Median wait went from about ninety seconds to just over four minutes on a bad run.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Priya",
+          "text": "Four minutes with no progress indicator is an eternity. People assume it's broken and they close the tab.",
+          "pause_after": 0.7
+        },
+        {
+          "speaker": "Alex",
+          "text": "That's my working theory. I pulled the session recordings for forty drop-offs and thirty-one of them closed during the wait.",
+          "pause_after": 0.8
+        },
+        {
+          "speaker": "Priya",
+          "text": "Thirty-one out of forty. Okay, that's not a theory anymore, that's a finding.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Alex",
+          "text": "Right.",
+          "pause_after": 0.4
+        },
+        {
+          "speaker": "Priya",
+          "text": "So what do you want to do? Drop the quality bar, or show the wait honestly?",
+          "pause_after": 0.9
+        },
+        {
+          "speaker": "Alex",
+          "text": "I'd rather not drop the bar. The whole reason we added it was that people were getting results that didn't look like them.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Priya",
+          "text": "Agreed, we shouldn't trade quality for speed. But we can be honest about the trade.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Alex",
+          "text": "Meaning what, exactly?",
+          "pause_after": 0.4
+        },
+        {
+          "speaker": "Priya",
+          "text": "Meaning we tell them. Show a live status line. First pass done, checking likeness, regenerating two of eight. People wait if they can see progress.",
+          "pause_after": 1.0
+        },
+        {
+          "speaker": "Alex",
+          "text": "That's a nice framing. It turns dead time into a signal that we're being careful on their behalf.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Priya",
+          "text": "Exactly. The wait becomes a feature instead of a bug.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Alex",
+          "text": "How long would that take to build, roughly?",
+          "pause_after": 0.4
+        },
+        {
+          "speaker": "Priya",
+          "text": "The backend already emits the events. We just don't surface them. So it's mostly a front end job. Two days, maybe three with testing.",
+          "pause_after": 0.8
+        },
+        {
+          "speaker": "Alex",
+          "text": "And if it doesn't move the number?",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Priya",
+          "text": "Then the problem isn't the wait, it's the result. And that's a much harder conversation.",
+          "pause_after": 0.9
+        },
+        {
+          "speaker": "Alex",
+          "text": "Fair. Let's timebox it. Three days to build, one week of traffic, and we look at completed to paid again.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Priya",
+          "text": "Works for me. I'll take the front end. Can you own the instrumentation so we actually have clean before and after data?",
+          "pause_after": 0.7
+        },
+        {
+          "speaker": "Alex",
+          "text": "Yeah, I'll do that today. I want the baseline locked before we ship anything, otherwise we'll be arguing about the baseline in a week.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Priya",
+          "text": "You have been burned by that before.",
+          "pause_after": 0.4
+        },
+        {
+          "speaker": "Alex",
+          "text": "Twice. Never again.",
+          "pause_after": 0.7
+        },
+        {
+          "speaker": "Priya",
+          "text": "Alright. One more thing before we wrap. Do we tell the wider team now, or after we have a result?",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Alex",
+          "text": "Now. If I sit on a halved conversion rate for a week and someone finds it independently, that's a trust problem.",
+          "pause_after": 0.8
+        },
+        {
+          "speaker": "Priya",
+          "text": "Good call. Put it on the agenda for the group review and I'll bring the mockups.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Alex",
+          "text": "Done. See you in there.",
+          "pause_after": 0.4
+        }
+      ],
+      "pause_before": 0.0
+    },
+    {
+      "id": "part-2-group",
+      "label": "Part 2 - four-person meeting",
+      "speakers": [
+        "Alex",
+        "Priya",
+        "Rohan",
+        "Chloe"
+      ],
+      "segments": [
+        {
+          "speaker": "Chloe",
+          "text": "Alright, everyone's here. Alex, you asked for the first slot, so go ahead.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Alex",
+          "text": "Thanks. Short version. Completed signup to paid order has fallen from eleven percent to six and a half over the last three months.",
+          "pause_after": 0.9
+        },
+        {
+          "speaker": "Rohan",
+          "text": "Over what sample? I want to know if that's noise before I get worried.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Alex",
+          "text": "About four thousand completed signups in each window. It's not noise.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Rohan",
+          "text": "Okay. Then I'm worried.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Do we know the cause, or are we still guessing?",
+          "pause_after": 0.4
+        },
+        {
+          "speaker": "Priya",
+          "text": "We're fairly confident. The quality threshold we shipped in April triggers silent regeneration, and that pushed median wait from ninety seconds to four minutes.",
+          "pause_after": 0.9
+        },
+        {
+          "speaker": "Chloe",
+          "text": "And nobody tells the user that.",
+          "pause_after": 0.4
+        },
+        {
+          "speaker": "Priya",
+          "text": "Nobody tells the user anything. They see a spinner.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Rohan",
+          "text": "That explains something on my side, actually. Support tickets tagged nothing happened are up roughly three times since April.",
+          "pause_after": 0.8
+        },
+        {
+          "speaker": "Alex",
+          "text": "That lines up almost exactly with the deploy date.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Rohan",
+          "text": "It does. I should have connected those two things a month ago.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Let's not do blame, let's do fixes. What's the proposal?",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Priya",
+          "text": "Surface the real progress. A live status line that says what the system is doing, including when it's regenerating a result for quality.",
+          "pause_after": 0.9
+        },
+        {
+          "speaker": "Chloe",
+          "text": "I like that. It's honest and it makes us look careful rather than slow.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Rohan",
+          "text": "Can we also cap it? If regeneration is going to take more than three minutes, offer to email them when it's ready.",
+          "pause_after": 0.8
+        },
+        {
+          "speaker": "Alex",
+          "text": "That's a good addition. It converts an abandoned session into a captured email at worst.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Priya",
+          "text": "It's more work though. The email path needs a template, a queue, and a resume link.",
+          "pause_after": 0.7
+        },
+        {
+          "speaker": "Chloe",
+          "text": "How much more?",
+          "pause_after": 0.4
+        },
+        {
+          "speaker": "Priya",
+          "text": "Another three or four days on top of the status line.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Then split it. Status line first, ship it this week, measure it. Email fallback in the next cycle if the number hasn't recovered.",
+          "pause_after": 0.9
+        },
+        {
+          "speaker": "Rohan",
+          "text": "Agreed. And I'll retag the support backlog so we can watch that number move too.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Alex",
+          "text": "I'm locking the baseline metrics today, before anything ships.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Good. I don't want a repeat of the email capture argument.",
+          "pause_after": 0.6
+        },
+        {
+          "speaker": "Priya",
+          "text": "Nobody wants that.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Rohan",
+          "text": "One question. If the status line works, do we ever go back and raise the quality bar further?",
+          "pause_after": 0.8
+        },
+        {
+          "speaker": "Alex",
+          "text": "Possibly. If people tolerate a visible four minute wait, we have room to be stricter. But I'd want the data first.",
+          "pause_after": 0.7
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Data first. Always. Okay, actions. Priya owns the status line, Alex owns instrumentation, Rohan owns support tagging, and I'll take the update to the leadership sync on Thursday.",
+          "pause_after": 0.9
+        },
+        {
+          "speaker": "Priya",
+          "text": "Clear.",
+          "pause_after": 0.4
+        },
+        {
+          "speaker": "Rohan",
+          "text": "Clear.",
+          "pause_after": 0.4
+        },
+        {
+          "speaker": "Alex",
+          "text": "Clear. I'll post the baseline in the channel by six.",
+          "pause_after": 0.5
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Perfect. Thanks everyone, that was a good one.",
+          "pause_after": 0.4
+        }
+      ],
+      "pause_before": 6.0
+    }
+  ]
+}
